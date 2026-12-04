@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Coding Task Factory</title>
+  <link rel="stylesheet" href="/app.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <p>INNODATA TRACK 1</p>
+      <h1>Coding Task Factory</h1>
+    </header>
+    <div class="workspace">
+      <section aria-labelledby="repository-title">
+        <h2 id="repository-title">Repository</h2>
+        <form id="repository">
+          <label for="url">Public GitHub URL</label>
+          <input id="url" name="url" required type="url" maxlength="160" placeholder="https://github.com/owner/repo">
+          <label for="ref">Tag, branch or commit</label>
+          <input id="ref" name="ref" required maxlength="128" value="HEAD">
+          <label for="idea">Feature idea <small>Optional</small></label>
+          <textarea id="idea" name="idea" maxlength="500" rows="3"></textarea>
+          <div class="actions">
+            <button name="mode" value="inspect" type="submit" class="secondary">Inspect</button>
+            <button name="mode" value="generate" type="submit">Generate task</button>
+          </div>
+        </form>
+      </section>
+      <section aria-labelledby="results-title">
+        <h2 id="results-title">Run</h2>
+        <p id="state" role="status">Choose a repository to begin.</p>
+        <dl id="profile" hidden></dl>
+        <ol id="events" aria-label="Run progress"></ol>
+        <div id="outcome"></div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
